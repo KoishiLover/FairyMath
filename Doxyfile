@@ -1,0 +1,17 @@
+PROJECT_NAME           = FairyMath
+OUTPUT_DIRECTORY       = out/docs
+OUTPUT_LANGUAGE        = Chinese
+INPUT_ENCODING         = UTF-8
+INPUT                  = include/fairy/math
+FILE_PATTERNS          = *.h
+STRIP_FROM_PATH        = include
+STRIP_FROM_INC_PATH    = include
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = NO
+EXCLUDE_SYMBOLS        = fairy::math::detail*
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO

@@ -1,0 +1,5 @@
+foreach(suite IN ITEMS vec2 geometry intersects)
+    add_executable(fairymath_test_${suite} ${suite}.cpp)
+    target_link_libraries(fairymath_test_${suite} PRIVATE FairyMath::FairyMath)
+    add_test(NAME FairyMath.${suite} COMMAND fairymath_test_${suite})
+endforeach()
